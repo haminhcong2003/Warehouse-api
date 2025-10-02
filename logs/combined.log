@@ -1,4 +1,0 @@
-{"cash":5000000,"level":"warn","message":"Invoice creation failed: invalid cash for import","timestamp":"2025-09-30T16:21:40.121Z"}
-{"date":"2025-09-23","invoiceId":12,"level":"info","message":"Invoice created successfully","timestamp":"2025-09-30T16:21:50.815Z","total":0,"typeId":1,"userId":1,"warehouseId":1}
-{"date":"2025-09-23","invoiceId":13,"level":"info","message":"Invoice created successfully","timestamp":"2025-10-01T16:41:08.526Z","total":0,"typeId":1,"userId":1,"warehouseId":1}
-{"date":"2025-09-23","invoiceId":14,"level":"info","message":"Invoice created successfully","timestamp":"2025-10-01T16:41:11.991Z","total":0,"typeId":1,"userId":1,"warehouseId":1}
